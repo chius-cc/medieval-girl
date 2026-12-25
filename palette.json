@@ -1,0 +1,85 @@
+{
+  "version": "0.1.0",
+  "status": "estimated",
+  "basis": "Estimated from publicly visible frames of the source video. Lighting, watercolor texture and video compression shift the rendered colors; these values are a reconstruction aid, not official color specifications.",
+  "colors": [
+    {
+      "name": "hair-light",
+      "hex": "#F4E3B2",
+      "usage": "main pale-blonde hair mass",
+      "status": "estimated"
+    },
+    {
+      "name": "hair-shadow",
+      "hex": "#D8BE82",
+      "usage": "hair shadow and line-adjacent warm tones",
+      "status": "estimated"
+    },
+    {
+      "name": "eyes",
+      "hex": "#6FA8D8",
+      "usage": "blue-grey irises",
+      "status": "estimated"
+    },
+    {
+      "name": "skin",
+      "hex": "#F7E3D3",
+      "usage": "fair warm skin base",
+      "status": "estimated"
+    },
+    {
+      "name": "blush",
+      "hex": "#E8A7A0",
+      "usage": "soft cheek blush",
+      "status": "estimated"
+    },
+    {
+      "name": "top-white",
+      "hex": "#F7F1E6",
+      "usage": "white ruffled top and shorts",
+      "status": "estimated"
+    },
+    {
+      "name": "corset-brown",
+      "hex": "#4B3428",
+      "usage": "dark brown corset",
+      "status": "estimated"
+    },
+    {
+      "name": "belt-rust",
+      "hex": "#B4653A",
+      "usage": "crossed belt and sash accents",
+      "status": "estimated"
+    },
+    {
+      "name": "coat-grey-blue",
+      "hex": "#7E93A6",
+      "usage": "oversized off-shoulder coat",
+      "status": "estimated"
+    },
+    {
+      "name": "coat-shadow",
+      "hex": "#5D7285",
+      "usage": "coat shadow side",
+      "status": "estimated"
+    },
+    {
+      "name": "boots-brown",
+      "hex": "#8A6A52",
+      "usage": "folded brown boots",
+      "status": "estimated"
+    },
+    {
+      "name": "sword-gold",
+      "hex": "#C9A227",
+      "usage": "sword guard and small metal accents",
+      "status": "estimated"
+    },
+    {
+      "name": "ink",
+      "hex": "#2B2622",
+      "usage": "hand-drawn ink outlines",
+      "status": "estimated"
+    }
+  ]
+}

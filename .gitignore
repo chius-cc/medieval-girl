@@ -1,0 +1,11 @@
+# Local source material must not be committed
+source-media/
+*.mp4
+*.mov
+frames/
+drafts/
+.DS_Store
+__pycache__/
+
+# Unapproved generation drafts
+references/drafts/

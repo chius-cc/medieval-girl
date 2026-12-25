@@ -1,0 +1,265 @@
+{
+  "$schema": "./schema/character.schema.json",
+  "schema_version": "1.0.0",
+  "id": "medieval-girl-unofficial",
+  "version": "1.0.0",
+  "status": "unofficial-fan-made",
+  "canonical_name": null,
+  "working_title": "Medieval Girl",
+  "fan_nicknames": [
+    {
+      "name": "金发大小姐",
+      "language": "zh-CN",
+      "status": "fan-nickname-not-canonical"
+    }
+  ],
+  "identity": {
+    "age": null,
+    "age_status": "unknown-not-stated-in-source",
+    "height_cm": null,
+    "species": null,
+    "occupation": null,
+    "notes": "No official name, age, height, species, occupation or backstory was found in the source material checked for v0.1.0. The outfit reads as fantasy-adventurer clothing; that is an observation, not a canonical occupation."
+  },
+  "provenance": {
+    "original_creator": "NOBU (@nbykos)",
+    "original_post": "https://x.com/nbykos/status/2133852341086699979",
+    "original_post_date_utc": "2026-12-18T09:10:17Z",
+    "source_context": "Kling 4.5 Preview line-melting test no. 15; a 15-second dance clip in a medieval storybook town.",
+    "official_reference_sheet_found": false,
+    "official_prompt_found": false
+  },
+  "appearance": {
+    "hair": "Very voluminous pale-blonde long wavy hair reaching below the waist, soft bangs, and one large curved ahoge on top of the head.",
+    "eyes": "Large blue-grey eyes with dark lashes.",
+    "face": "Soft round anime face, small nose, small mouth, light blush.",
+    "skin": "Fair warm skin.",
+    "signature_traits": [
+      "large curved ahoge",
+      "voluminous pale-blonde waist-length wavy hair",
+      "blue-grey eyes",
+      "off-shoulder oversized grey-blue coat",
+      "dark brown corset over a white ruffled strapless top",
+      "white shorts with crossed brown belts",
+      "short sword at the left hip with a gold guard",
+      "brown folded boots"
+    ]
+  },
+  "outfit": {
+    "status": "observed-in-source-video",
+    "items": [
+      "white ruffled strapless top",
+      "dark brown fitted corset",
+      "white short shorts",
+      "crossed brown/rust belts",
+      "short sword worn at the left hip, gold guard",
+      "oversized grey-blue long coat slipped off the shoulders",
+      "brown folded mid-calf boots"
+    ]
+  },
+  "art_style": {
+    "summary": "European storybook illustration mixed with Japanese hand-drawn watercolor anime.",
+    "traits": [
+      "visible black ink outlines",
+      "low-saturation watercolor flats",
+      "paper grain",
+      "soft flat shading",
+      "not 3D, not glossy cel shading"
+    ]
+  },
+  "personality": {
+    "official": null,
+    "official_status": "unknown-not-stated-in-source",
+    "observed_in_source": [
+      "cheerful and playful while dancing",
+      "expressive hand gestures",
+      "ends the source clip with a wink"
+    ],
+    "fanon": []
+  },
+  "palette_file": "palette.json",
+  "assets": [
+    {
+      "id": "canonical-fullbody",
+      "path": "references/canonical-fullbody.png",
+      "kind": "reference",
+      "status": "ready",
+      "origin": "fan-made-reconstruction",
+      "description": "Single canonical full-body identity anchor, neutral standing pose",
+      "approved_date": "2026-12-25",
+      "sha256": "78e5df5b9a6f398b975dc53003f332c81ebd2bbb19d337a338cf311a484fdc15",
+      "width": 1008,
+      "height": 2240,
+      "notes": "Approved 2026-12-25. Known deviations: fingers are slender; coat collar reads slightly hood-like; sword is shorter than batch 01 but still longer than a dagger."
+    },
+    {
+      "id": "face-closeup",
+      "path": "references/face-closeup.png",
+      "kind": "reference",
+      "status": "ready",
+      "origin": "fan-made-reconstruction",
+      "description": "Face and hair identity anchor",
+      "approved_date": "2026-12-25",
+      "sha256": "e10f0e7d2bc0f8d9501f801f08548fe6beaa7cccd68d881f8997dfb9e118d00a",
+      "width": 1408,
+      "height": 1760,
+      "notes": "Approved 2026-12-25. Known deviation: ahoge still reads slightly crescent-shaped."
+    },
+    {
+      "id": "back-view",
+      "path": "references/back-view.png",
+      "kind": "reference",
+      "status": "ready",
+      "origin": "fan-made-reconstruction",
+      "description": "Back view showing hair length, coat and outfit rear construction",
+      "approved_date": "2026-12-25",
+      "sha256": "5cee21d5d4caae2068319f28fd3b3389260869f4cdd4ca6f44f44452f5b2095c",
+      "width": 1008,
+      "height": 2240,
+      "notes": "Approved 2026-12-25. Known deviations: rear corset lacing is a reconstruction detail not confirmed by the source; sword remains slightly long."
+    },
+    {
+      "id": "turnaround-front",
+      "path": "references/turnaround-front.png",
+      "kind": "turnaround",
+      "status": "ready",
+      "origin": "fan-made-reconstruction",
+      "description": "Front view, same scale and proportions as other turnaround views",
+      "approved_date": "2026-12-25",
+      "width": 1152,
+      "height": 2048,
+      "sha256": "63c636f6333fd090462a645829633efbcef8be91ce137e9d42a8f3e8a026c1a5",
+      "notes": "Approved 2026-12-25. Known deviation: fingers are slender."
+    },
+    {
+      "id": "turnaround-three-quarter",
+      "path": "references/turnaround-three-quarter.png",
+      "kind": "turnaround",
+      "status": "ready",
+      "origin": "fan-made-reconstruction",
+      "description": "Three-quarter view, same scale and proportions",
+      "approved_date": "2026-12-25",
+      "width": 1152,
+      "height": 2048,
+      "sha256": "686c7214daa8fedb1de0b07b0038fac9dd4f511bea1be7a6912ac36cd8c06ed2",
+      "notes": "Approved 2026-12-25. Known deviation: fingers are slender."
+    },
+    {
+      "id": "turnaround-side",
+      "path": "references/turnaround-side.png",
+      "kind": "turnaround",
+      "status": "ready",
+      "origin": "fan-made-reconstruction",
+      "description": "Side view, same scale and proportions",
+      "approved_date": "2026-12-25",
+      "width": 1152,
+      "height": 2048,
+      "sha256": "ba35aed3efc63b1b70a695dc3fec77b644b8bb5a70f0fb62afb8c28caf3f3ae0",
+      "notes": "Approved 2026-12-25. Left-side profile so the left-hip sword remains visible."
+    },
+    {
+      "id": "turnaround-back",
+      "path": "references/turnaround-back.png",
+      "kind": "turnaround",
+      "status": "ready",
+      "origin": "fan-made-reconstruction",
+      "description": "Back view, same scale and proportions",
+      "approved_date": "2026-12-25",
+      "width": 1152,
+      "height": 2048,
+      "sha256": "be7343b68e1aedd8c070dc0348e18af0fcf63988f614b0ccbdc6ec03e6281443",
+      "notes": "Approved 2026-12-25. Known deviations: rear corset lacing is a reconstruction detail; fingers are slender."
+    },
+    {
+      "id": "expressions-grid",
+      "path": "references/expressions-grid.png",
+      "kind": "reference",
+      "status": "ready",
+      "origin": "fan-made-reconstruction",
+      "description": "2x3 expression grid: neutral, smile, laugh, surprise, wink, pout",
+      "approved_date": "2026-12-25",
+      "width": 1408,
+      "height": 1760,
+      "sha256": "ea89bc0c3f8cd1dd6e602490dc786f0b1d6480bf54148a6cc42ed674edc7179b",
+      "notes": "Approved 2026-12-25. Order: neutral, gentle smile, laugh, surprise, wink, pout. Known deviation: ahoge remains slightly crescent-shaped, consistent with the approved face close-up."
+    },
+    {
+      "id": "outfit-breakdown",
+      "path": "references/outfit-breakdown.png",
+      "kind": "reference",
+      "status": "ready",
+      "origin": "fan-made-reconstruction",
+      "description": "Outfit item breakdown without changing the canonical design",
+      "approved_date": "2026-12-25",
+      "width": 1792,
+      "height": 1344,
+      "sha256": "9e8da3e469ba8b84668565f81cd29ddf0899559506e4e7fb21ecb233ddb88106",
+      "notes": "Approved 2026-12-25. Known deviations: coat lapels read more trench-like than the source; ruffled top is puffier than worn."
+    },
+    {
+      "id": "model-sheet",
+      "path": "sheets/model-sheet.png",
+      "kind": "sheet",
+      "status": "ready",
+      "origin": "fan-made-reconstruction",
+      "description": "Human-readable model sheet assembled from approved single assets",
+      "approved_date": "2026-12-25",
+      "width": 4060,
+      "height": 1860,
+      "sha256": "50b9a15c29af0d42929f5fd7f4e7f6ff9a86a894d29d4a9b3ad756791139f1f2",
+      "notes": "Approved 2026-12-25. Assembled from the approved turnaround views and estimated palette; palette values remain estimated, not official."
+    },
+    {
+      "id": "expression-sheet",
+      "path": "sheets/expression-sheet.png",
+      "kind": "sheet",
+      "status": "ready",
+      "origin": "fan-made-reconstruction",
+      "description": "Human-readable expression sheet",
+      "approved_date": "2026-12-25",
+      "width": 1880,
+      "height": 2480,
+      "sha256": "44440226b0aa72d2782cf7c13e74bc006774a00e6368f449f6e9cffc74d0e390",
+      "notes": "Approved 2026-12-25. Assembled from the approved expressions grid with labels."
+    },
+    {
+      "id": "outfit-sheet",
+      "path": "sheets/outfit-sheet.png",
+      "kind": "sheet",
+      "status": "ready",
+      "origin": "fan-made-reconstruction",
+      "description": "Human-readable outfit and palette sheet",
+      "approved_date": "2026-12-25",
+      "width": 1880,
+      "height": 1540,
+      "sha256": "a23262168175092013aaa95df0ecd1d2effbc48d7ff5a8cd6ca50316f78bc012",
+      "notes": "Approved 2026-12-25. Assembled from the approved outfit breakdown with item labels."
+    },
+    {
+      "id": "card-avatar",
+      "path": "card/avatar.png",
+      "kind": "card",
+      "status": "ready",
+      "origin": "fan-made-reconstruction",
+      "description": "Character Card avatar, to be derived from an approved face reference",
+      "approved_date": "2026-12-25",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "0cb29572155214f475478114749233e823b0bce438fc6b1ccccb2f82ee851009",
+      "notes": "Derived 2026-12-25 by square-cropping the approved face close-up; no new face was generated."
+    }
+  ],
+  "prompts": {
+    "identity_en": "prompts/identity.en.md",
+    "identity_zh_cn": "prompts/identity.zh-CN.md",
+    "negative": "prompts/negative.md",
+    "reference_pack": "prompts/reference-pack.md"
+  },
+  "rights": {
+    "unofficial": true,
+    "affiliated_with_original_creator": false,
+    "source_media_included": false,
+    "character_design_license_granted": false,
+    "notes": "Documentation and fan-made reconstruction only. See NOTICE.md."
+  }
+}

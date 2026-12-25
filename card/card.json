@@ -1,0 +1,201 @@
+{
+  "spec": "chara_card_v3",
+  "spec_version": "3.0",
+  "data": {
+    "name": "Medieval Girl (unofficial)",
+    "nickname": "金发大小姐",
+    "description": "Unofficial fan-made documentation for an unnamed blonde anime adventurer from NOBU's 2026-12-18 Kling 4.5 Preview test no. 15. She has very voluminous pale-blonde waist-length wavy hair, one large curved ahoge, large blue-grey eyes, a white ruffled strapless top under a dark brown corset, white shorts with crossed brown belts, a short sword at her left hip, an oversized grey-blue coat slipped off her shoulders, and brown folded boots. The art style is European storybook illustration mixed with Japanese hand-drawn watercolor anime: visible ink outlines, low-saturation watercolor flats and paper grain. No official name, age or personality is known.",
+    "personality": "Unknown in source material. In the source clip she is cheerful and playful while dancing; do not treat that performance as a canonical personality.",
+    "scenario": "",
+    "first_mes": "",
+    "mes_example": "",
+    "creator_notes": "Unofficial fan-made card. Not affiliated with NOBU or Kling. No official name, age, backstory or personality was found. See sources.md and NOTICE.md in the repository.",
+    "system_prompt": "",
+    "post_history_instructions": "",
+    "alternate_greetings": [],
+    "group_only_greetings": [],
+    "tags": [
+      "unofficial",
+      "fan-made",
+      "anime",
+      "blonde",
+      "adventurer",
+      "watercolor",
+      "kling"
+    ],
+    "creator": "",
+    "character_version": "1.0.0",
+    "assets": [
+      {
+        "type": "icon",
+        "uri": "embeded://assets/icon/images/avatar.png",
+        "name": "avatar",
+        "ext": "png"
+      },
+      {
+        "type": "other",
+        "uri": "embeded://assets/other/images/canonical-fullbody.png",
+        "name": "canonical-fullbody",
+        "ext": "png"
+      },
+      {
+        "type": "other",
+        "uri": "embeded://assets/other/images/back-view.png",
+        "name": "back-view",
+        "ext": "png"
+      },
+      {
+        "type": "other",
+        "uri": "embeded://assets/other/images/turnaround-front.png",
+        "name": "turnaround-front",
+        "ext": "png"
+      },
+      {
+        "type": "other",
+        "uri": "embeded://assets/other/images/turnaround-three-quarter.png",
+        "name": "turnaround-three-quarter",
+        "ext": "png"
+      },
+      {
+        "type": "other",
+        "uri": "embeded://assets/other/images/turnaround-side.png",
+        "name": "turnaround-side",
+        "ext": "png"
+      },
+      {
+        "type": "other",
+        "uri": "embeded://assets/other/images/turnaround-back.png",
+        "name": "turnaround-back",
+        "ext": "png"
+      },
+      {
+        "type": "other",
+        "uri": "embeded://assets/other/images/expressions-grid.png",
+        "name": "expressions-grid",
+        "ext": "png"
+      },
+      {
+        "type": "other",
+        "uri": "embeded://assets/other/images/outfit-breakdown.png",
+        "name": "outfit-breakdown",
+        "ext": "png"
+      },
+      {
+        "type": "other",
+        "uri": "embeded://assets/other/images/face-closeup.png",
+        "name": "face-closeup",
+        "ext": "png"
+      }
+    ],
+    "source": [
+      "https://x.com/nbykos/status/2133852341086699979",
+      "https://x.com/nima2qisi2/status/2134953143763140709"
+    ],
+    "extensions": {
+      "provenance": {
+        "original_creator": "NOBU (@nbykos)",
+        "original_post": "https://x.com/nbykos/status/2133852341086699979",
+        "original_post_date_utc": "2026-12-18T09:10:17Z",
+        "source_context": "Kling 4.5 Preview line-melting test no. 15; a 15-second dance clip in a medieval storybook town.",
+        "official_reference_sheet_found": false,
+        "official_prompt_found": false
+      },
+      "palette": [
+        {
+          "name": "hair-light",
+          "hex": "#F4E3B2",
+          "usage": "main pale-blonde hair mass",
+          "status": "estimated"
+        },
+        {
+          "name": "hair-shadow",
+          "hex": "#D8BE82",
+          "usage": "hair shadow and line-adjacent warm tones",
+          "status": "estimated"
+        },
+        {
+          "name": "eyes",
+          "hex": "#6FA8D8",
+          "usage": "blue-grey irises",
+          "status": "estimated"
+        },
+        {
+          "name": "skin",
+          "hex": "#F7E3D3",
+          "usage": "fair warm skin base",
+          "status": "estimated"
+        },
+        {
+          "name": "blush",
+          "hex": "#E8A7A0",
+          "usage": "soft cheek blush",
+          "status": "estimated"
+        },
+        {
+          "name": "top-white",
+          "hex": "#F7F1E6",
+          "usage": "white ruffled top and shorts",
+          "status": "estimated"
+        },
+        {
+          "name": "corset-brown",
+          "hex": "#4B3428",
+          "usage": "dark brown corset",
+          "status": "estimated"
+        },
+        {
+          "name": "belt-rust",
+          "hex": "#B4653A",
+          "usage": "crossed belt and sash accents",
+          "status": "estimated"
+        },
+        {
+          "name": "coat-grey-blue",
+          "hex": "#7E93A6",
+          "usage": "oversized off-shoulder coat",
+          "status": "estimated"
+        },
+        {
+          "name": "coat-shadow",
+          "hex": "#5D7285",
+          "usage": "coat shadow side",
+          "status": "estimated"
+        },
+        {
+          "name": "boots-brown",
+          "hex": "#8A6A52",
+          "usage": "folded brown boots",
+          "status": "estimated"
+        },
+        {
+          "name": "sword-gold",
+          "hex": "#C9A227",
+          "usage": "sword guard and small metal accents",
+          "status": "estimated"
+        },
+        {
+          "name": "ink",
+          "hex": "#2B2622",
+          "usage": "hand-drawn ink outlines",
+          "status": "estimated"
+        }
+      ],
+      "unknown_fields": [
+        "canonical_name",
+        "age",
+        "height_cm",
+        "species",
+        "occupation",
+        "official_personality",
+        "backstory"
+      ],
+      "rights": {
+        "unofficial": true,
+        "affiliated_with_original_creator": false,
+        "source_media_included": false,
+        "character_design_license_granted": false,
+        "notes": "Documentation and fan-made reconstruction only. See NOTICE.md."
+      }
+    }
+  }
+}
