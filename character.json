@@ -2,7 +2,7 @@
   "$schema": "./schema/character.schema.json",
   "schema_version": "1.0.0",
   "id": "medieval-girl-unofficial",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "status": "unofficial-fan-made",
   "canonical_name": null,
   "working_title": "Medieval Girl",
@@ -19,7 +19,7 @@
     "height_cm": null,
     "species": null,
     "occupation": null,
-    "notes": "No official name, age, height, species, occupation or backstory was found in the source material checked for v0.1.0. The outfit reads as fantasy-adventurer clothing; that is an observation, not a canonical occupation."
+    "notes": "No official name, age, height, species, occupation or backstory was found in the source material checked as of 2026-12-25. The outfit reads as fantasy-adventurer clothing; that is an observation, not a canonical occupation."
   },
   "provenance": {
     "original_creator": "NOBU (@nbykos)",
@@ -42,7 +42,7 @@
       "dark brown corset over a white ruffled strapless top",
       "white shorts with crossed brown belts",
       "short sword at the left hip with a gold guard",
-      "brown folded boots"
+      "brown folded mid-calf heeled boots with outer cuff ribbon bows"
     ]
   },
   "outfit": {
@@ -54,7 +54,7 @@
       "crossed brown/rust belts",
       "short sword worn at the left hip, gold guard",
       "oversized grey-blue long coat slipped off the shoulders",
-      "brown folded mid-calf boots"
+      "brown folded mid-calf heeled boots with outer cuff ribbon bows"
     ]
   },
   "art_style": {
@@ -90,7 +90,7 @@
       "sha256": "78e5df5b9a6f398b975dc53003f332c81ebd2bbb19d337a338cf311a484fdc15",
       "width": 1008,
       "height": 2240,
-      "notes": "Approved 2026-12-25. Known deviations: fingers are slender; coat collar reads slightly hood-like; sword is shorter than batch 01 but still longer than a dagger."
+      "notes": "Approved 2026-12-25. Known deviations: fingers are slender; coat collar reads slightly hood-like; sword is shorter than batch 01 but still longer than a dagger; boots are rendered flat with straps/buckles rather than the source's low chunky heels and outer cuff ribbon bows; proportions are slightly taller (~6 heads) than the source's ~5–5.5-head storybook proportions."
     },
     {
       "id": "face-closeup",
@@ -103,7 +103,7 @@
       "sha256": "e10f0e7d2bc0f8d9501f801f08548fe6beaa7cccd68d881f8997dfb9e118d00a",
       "width": 1408,
       "height": 1760,
-      "notes": "Approved 2026-12-25. Known deviation: ahoge still reads slightly crescent-shaped."
+      "notes": "Approved 2026-12-25. Known deviations: ahoge still reads slightly crescent-shaped; eyes include detailed vertical pupils and lower highlights compared to the simpler oval irises in the source clip."
     },
     {
       "id": "back-view",
@@ -116,7 +116,7 @@
       "sha256": "5cee21d5d4caae2068319f28fd3b3389260869f4cdd4ca6f44f44452f5b2095c",
       "width": 1008,
       "height": 2240,
-      "notes": "Approved 2026-12-25. Known deviations: rear corset lacing is a reconstruction detail not confirmed by the source; sword remains slightly long."
+      "notes": "Approved 2026-12-25. Known deviations: rear corset lacing is a reconstruction detail not confirmed by the source; sword remains slightly long; boots are flat buckled rather than low chunky heeled with cuff bows; proportions are slightly taller (~6 heads) than the source."
     },
     {
       "id": "turnaround-front",
@@ -129,7 +129,7 @@
       "width": 1152,
       "height": 2048,
       "sha256": "63c636f6333fd090462a645829633efbcef8be91ce137e9d42a8f3e8a026c1a5",
-      "notes": "Approved 2026-12-25. Known deviation: fingers are slender."
+      "notes": "Approved 2026-12-25. Known deviations: fingers are slender; boots are flat buckled rather than low chunky heeled with outer cuff ribbon bows; proportions are slightly taller (~6 heads) than the source."
     },
     {
       "id": "turnaround-three-quarter",
@@ -142,7 +142,7 @@
       "width": 1152,
       "height": 2048,
       "sha256": "686c7214daa8fedb1de0b07b0038fac9dd4f511bea1be7a6912ac36cd8c06ed2",
-      "notes": "Approved 2026-12-25. Known deviation: fingers are slender."
+      "notes": "Approved 2026-12-25. Known deviations: fingers are slender; boots are flat buckled rather than low chunky heeled with outer cuff ribbon bows; proportions are slightly taller (~6 heads) than the source."
     },
     {
       "id": "turnaround-side",
@@ -155,7 +155,7 @@
       "width": 1152,
       "height": 2048,
       "sha256": "ba35aed3efc63b1b70a695dc3fec77b644b8bb5a70f0fb62afb8c28caf3f3ae0",
-      "notes": "Approved 2026-12-25. Left-side profile so the left-hip sword remains visible."
+      "notes": "Approved 2026-12-25. Left-side profile so the left-hip sword remains visible. Known deviations: boots are flat buckled rather than low chunky heeled with outer cuff ribbon bows; proportions are slightly taller (~6 heads) than the source."
     },
     {
       "id": "turnaround-back",
@@ -168,7 +168,7 @@
       "width": 1152,
       "height": 2048,
       "sha256": "be7343b68e1aedd8c070dc0348e18af0fcf63988f614b0ccbdc6ec03e6281443",
-      "notes": "Approved 2026-12-25. Known deviations: rear corset lacing is a reconstruction detail; fingers are slender."
+      "notes": "Approved 2026-12-25. Known deviations: rear corset lacing is a reconstruction detail; fingers are slender; boots are flat buckled rather than low chunky heeled with cuff bows; proportions are slightly taller (~6 heads) than the source."
     },
     {
       "id": "expressions-grid",
@@ -181,7 +181,7 @@
       "width": 1408,
       "height": 1760,
       "sha256": "ea89bc0c3f8cd1dd6e602490dc786f0b1d6480bf54148a6cc42ed674edc7179b",
-      "notes": "Approved 2026-12-25. Order: neutral, gentle smile, laugh, surprise, wink, pout. Known deviation: ahoge remains slightly crescent-shaped, consistent with the approved face close-up."
+      "notes": "Approved 2026-12-25. Order: neutral, gentle smile, laugh, surprise, wink, pout. Known deviations: ahoge remains slightly crescent-shaped and eyes retain detailed vertical pupils/highlights, consistent with the approved face close-up."
     },
     {
       "id": "outfit-breakdown",
@@ -194,7 +194,7 @@
       "width": 1792,
       "height": 1344,
       "sha256": "9e8da3e469ba8b84668565f81cd29ddf0899559506e4e7fb21ecb233ddb88106",
-      "notes": "Approved 2026-12-25. Known deviations: coat lapels read more trench-like than the source; ruffled top is puffier than worn."
+      "notes": "Approved 2026-12-25. Known deviations: coat lapels read more trench-like than the source; ruffled top is puffier than worn; boots are flat buckled rather than low chunky heeled with outer cuff ribbon bows."
     },
     {
       "id": "model-sheet",
@@ -205,9 +205,9 @@
       "description": "Human-readable model sheet assembled from approved single assets",
       "approved_date": "2026-12-25",
       "width": 4060,
-      "height": 1860,
-      "sha256": "50b9a15c29af0d42929f5fd7f4e7f6ff9a86a894d29d4a9b3ad756791139f1f2",
-      "notes": "Approved 2026-12-25. Assembled from the approved turnaround views and estimated palette; palette values remain estimated, not official."
+      "height": 1920,
+      "sha256": "20fffebecfefaefb41186fd11dad8e88bbbdb14478a6dc5081604e794476413b",
+      "notes": "Rebuilt 2026-12-25 via tools/build_sheets.py at uniform character scale from the approved turnaround views and estimated palette; inherits the turnaround deviations (flat buckled boots and ~6-head proportions); palette values remain estimated, not official."
     },
     {
       "id": "expression-sheet",
@@ -230,10 +230,10 @@
       "origin": "fan-made-reconstruction",
       "description": "Human-readable outfit and palette sheet",
       "approved_date": "2026-12-25",
-      "width": 1880,
-      "height": 1540,
-      "sha256": "a23262168175092013aaa95df0ecd1d2effbc48d7ff5a8cd6ca50316f78bc012",
-      "notes": "Approved 2026-12-25. Assembled from the approved outfit breakdown with item labels."
+      "width": 1920,
+      "height": 1794,
+      "sha256": "95a3fffeddba8bda8c9d7692391c9eb61ad4b59b7fab48d7095b5f89069e3085",
+      "notes": "Rebuilt 2026-12-25 via tools/build_sheets.py from the approved outfit breakdown with non-overlapping external item labels and the estimated palette bar; inherits the flat buckled boot and trench-like lapel deviations."
     },
     {
       "id": "card-avatar",

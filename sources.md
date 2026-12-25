@@ -20,6 +20,6 @@ Last checked: 2026-12-25.
 - Character Card V3 specification: https://raw.githubusercontent.com/kwaroran/character-card-spec-v3/main/SPEC_V3.md
 - Chinese AI character-reference gallery using front/side/back sheets plus outfit breakdowns: https://github.com/anhao/ai-pose-gallery-zh
 
-## Search result recorded for v0.1.0
+## Search result recorded (checked as of 2026-12-25)
 
-No public official reference sheet, official prompt, official name, age or personality profile for this character was found in the X/GitHub checks performed before v0.1.0. That is a search result, not proof that no such material exists anywhere.
+No public official reference sheet, official prompt, official name, age or personality profile for this character was found in the X/GitHub/recap checks performed for v0.1.0 and re-checked on 2026-12-25. That is a search result, not proof that no such material exists anywhere.

@@ -1,5 +1,5 @@
 {
-  "version": "0.1.0",
+  "version": "1.0.1",
   "status": "estimated",
   "basis": "Estimated from publicly visible frames of the source video. Lighting, watercolor texture and video compression shift the rendered colors; these values are a reconstruction aid, not official color specifications.",
   "colors": [

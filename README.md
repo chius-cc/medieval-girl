@@ -14,7 +14,7 @@ There is no single community-wide character standard, so this repository combine
 
 The canonical data file is [`character.json`](character.json), validated against [`schema/character.schema.json`](schema/character.schema.json). Colors live in [`palette.json`](palette.json). Provenance is in [`sources.md`](sources.md); rights and reuse limits are in [`NOTICE.md`](NOTICE.md).
 
-## Current status (v1.0.0)
+## Current status (v1.0.1)
 
 | Layer | Status |
 |---|---|
@@ -31,7 +31,7 @@ The canonical data file is [`character.json`](character.json), validated against
 
 Known from the source clip: the visual design, outfit, art style, medieval-town dance context, and the fact that the clip was a Kling 4.5 Preview line-melting test.
 
-Not found in the source material checked for v0.1.0: an official name, age, height, species, occupation, backstory, personality, official reference sheet, or official prompt. Unknown fields are kept as `null` / `unknown` in the data instead of being filled with fanon. “金发大小姐” is recorded only as a Chinese fan nickname.
+Not found in the source material checked as of 2026-12-25: an official name, age, height, species, occupation, backstory, personality, official reference sheet, or official prompt. Unknown fields are kept as `null` / `unknown` in the data instead of being filled with fanon. “金发大小姐” is recorded only as a Chinese fan nickname.
 
 ## Repository layout
 
@@ -43,24 +43,34 @@ medieval-girl/
 ├── schema/character.schema.json
 ├── palette.json
 ├── references/          # single-image reference assets (9 ready)
-├── sheets/              # planned human-readable sheets
+├── sheets/              # human-readable sheets (3 ready)
 ├── prompts/             # identity, negative and reference-pack prompts
-├── card/card.json       # Character Card V3 JSON
+├── card/
+│   ├── card.json        # Character Card V3 JSON
+│   ├── avatar.png       # square avatar icon
+│   └── medieval-girl.charx
 ├── docs/standards.md    # how the three community formats map to this repo
-├── tools/validate.py
+├── tools/
+│   ├── validate.py
+│   ├── build_sheets.py
+│   └── build_charx.py
 ├── sources.md
 ├── NOTICE.md
 └── CHANGELOG.md
 ```
 
-## Validate
+## Build and validate
 
 ```bash
+python3 tools/build_sheets.py
+python3 tools/build_charx.py
 python3 tools/validate.py
 ```
 
-The validator checks JSON syntax, required fields, palette hex values, asset statuses, CCv3 identity fields, and the unofficial/no-source-media flags. If the `jsonschema` package is installed, it also validates `character.json` against the JSON Schema.
+`tools/build_sheets.py` rebuilds `sheets/model-sheet.png` (at uniform turnaround scale) and `sheets/outfit-sheet.png` (with non-overlapping external labels and the estimated palette bar) from `references/` and `palette.json`. `tools/build_charx.py` deterministically packages `card/medieval-girl.charx` from `card/card.json` and the PNG assets.
+
+`tools/validate.py` checks JSON syntax, required fields, cross-file version and palette sync, prompt file existence, ready-asset SHA-256 hashes and PNG dimensions, CCv3 identity fields, CHARX archive integrity, and the unofficial/no-source-media flags. If the `jsonschema` package is installed, it also validates `character.json` against the JSON Schema.
 
 ## Image asset policy
 
-Planned images in `references/` and `sheets/` are fan-made reconstructions, not official art and not frames from the source video. Each approved image should be listed in `character.json` with `origin: fan-made-reconstruction`, and any visible deviation from the source design should be documented before the asset is marked `ready`.
+Images in `references/` and `sheets/` are fan-made reconstructions, not official art and not frames from the source video. Each approved image is listed in `character.json` with `origin: fan-made-reconstruction`, and visible deviations from the source design are documented in `assets[].notes`.
